@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Asmina E S — Resume</title>
+    <style>
+      @page { size: A4; margin: 14mm 16mm; }
+      * { box-sizing: border-box; }
+      body { margin: 0; color: #262735; font: 9pt/1.38 Arial, Helvetica, sans-serif; }
+      h1, h2, h3, p, ul { margin: 0; }
+      h1 { color: #191a29; font-size: 26pt; letter-spacing: -1pt; line-height: 1.05; }
+      h2 { margin-bottom: 7px; color: #5547a0; font-size: 10pt; letter-spacing: 1.3pt; text-transform: uppercase; }
+      h3 { color: #202231; font-size: 9.3pt; }
+      a { color: #5145a1; text-decoration: none; }
+      header { padding-bottom: 10px; border-bottom: 2px solid #6556bc; }
+      .title { margin-top: 5px; color: #4c4d5b; font-size: 10.5pt; font-weight: 600; }
+      .contact { display: flex; flex-wrap: wrap; gap: 4px 13px; margin-top: 7px; color: #555b6b; font-size: 8.3pt; }
+      section { margin-top: 11px; }
+      .summary { color: #454a58; font-size: 8.8pt; }
+      .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+      .skill-row { color: #505463; font-size: 8.2pt; }
+      .skill-row strong { color: #252839; }
+      .role { margin-top: 8px; break-inside: avoid; }
+      .role-head { display: flex; justify-content: space-between; gap: 10px; }
+      .period { color: #5d5791; font-size: 8.2pt; font-weight: 600; white-space: nowrap; }
+      ul { margin-top: 3px; padding-left: 15px; }
+      li { margin: 2px 0; padding-left: 1px; }
+      .project { margin-top: 9px; break-inside: avoid; }
+      .project p { margin-top: 2px; color: #4e5361; }
+      .project .tags { color: #6b65a2; font-size: 8pt; }
+      .education-item { margin-top: 6px; break-inside: avoid; }
+      .education-item p { margin-top: 2px; color: #555b69; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>ASMINA E S</h1>
+      <p class="title">Python Developer | Backend &amp; Full-Stack Developer</p>
+      <div class="contact">
+        <a href="mailto:asminaes01@gmail.com">asminaes01@gmail.com</a>
+        <a href="tel:9744255167">9744255167</a>
+        <span>Calicut, India</span>
+        <a href="https://github.com/Asmina01">github.com/Asmina01</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p class="summary">
+        Python Developer with professional experience building backend applications, RESTful APIs, automation workflows, chatbot systems, and AI-driven solutions using Python, FastAPI, and Django. Hands-on experience with Laravel-based ERP development, database-driven business systems, authentication, scheduled automation, and full-stack web development. Strong foundation in MySQL/PostgreSQL, API integration, debugging, and Git/GitHub, with a focus on building secure, maintainable, and practical software solutions.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <p class="skill-row"><strong>Languages:</strong> Python, PHP, JavaScript, HTML, CSS</p>
+        <p class="skill-row"><strong>Frameworks &amp; Backend:</strong> FastAPI, Django, Laravel, RESTful APIs, JWT Authentication, Asynchronous Programming</p>
+        <p class="skill-row"><strong>Databases &amp; Data:</strong> MySQL, PostgreSQL, SQLite, SQL, CRUD, Database Optimization</p>
+        <p class="skill-row"><strong>Tools &amp; Frontend:</strong> Git, GitHub, VS Code, PyCharm, Bootstrap, jQuery, ReactJS</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+      <article class="role">
+        <div class="role-head">
+          <h3>Python Developer — Schneide Solutions Pvt Ltd</h3>
+          <span class="period">03/2025 – Present</span>
+        </div>
+        <ul>
+          <li>Develop scalable backend applications and RESTful APIs using Python and FastAPI for automation, ticketing, and AI-driven systems.</li>
+          <li>Work with FastAPI, PostgreSQL, MySQL, JWT authentication, asynchronous programming, Git/GitHub, and API integrations.</li>
+          <li>Contribute to chatbot workflows, scheduler automation, database optimization, debugging, and performance enhancement of production applications.</li>
+          <li>Develop and maintain ERP functionality, including finance and HR/leave-management workflows, database-driven business logic, and role-based access control using Laravel.</li>
+          <li>Work with Laravel routing, controllers, Blade views, database transactions, validation, notifications, scheduled tasks, and reporting workflows.</li>
+        </ul>
+      </article>
+      <article class="role">
+        <div class="role-head">
+          <h3>Python Full Stack Developer Intern — Inmakes Infotech</h3>
+          <span class="period">01/2024 – 09/2024</span>
+        </div>
+        <ul>
+          <li>Developed and maintained web applications using Python and Django, contributing to project features and backend logic.</li>
+          <li>Collaborated with senior developers to design and implement RESTful APIs for frontend–backend communication.</li>
+          <li>Worked with databases, CRUD operations, SQL queries, Django Forms, validation, and role-based access control.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <article class="project">
+        <h3>Finance ERP Development — Laravel</h3>
+        <p>Developed and enhanced finance ERP workflows using Laravel, MySQL, Blade, and scheduled/backend processes. Worked on Chart of Accounts, opening balances, customer/vendor accounting flows, tax-to-GL mapping, receipts/payments, journal posting, reports, validation, and role-based business rules.</p>
+        <p class="tags">Laravel · MySQL · Blade</p>
+      </article>
+      <article class="project">
+        <h3>Employee Leave Management System — Laravel</h3>
+        <p>Built a role-based HR leave management system with employee/admin workflows, department-head approval, leave balances, half-day leave, cancellation rules, holiday calendar, notifications, dashboards, analytics, and scheduled reminders/daily summaries.</p>
+        <p class="tags">Laravel · HR workflows · Scheduling</p>
+      </article>
+      <article class="project">
+        <h3>AI / Chatbot Systems — Python &amp; FastAPI</h3>
+        <p>Contributed to chatbot workflows and AI-driven backend systems, including API integration, asynchronous processing, scheduler automation, database operations, debugging, and performance improvements.</p>
+        <p class="tags">Python · FastAPI · API integration</p>
+      </article>
+      <article class="project">
+        <h3>Dropout Prediction Dashboard — Python</h3>
+        <p>Developed a Python/FastAPI-based dashboard for student dropout-risk prediction using a trained machine learning model, Excel-based data processing, prediction pipelines, and risk-level reporting.</p>
+        <p class="tags">Python · FastAPI · Machine learning · Excel</p>
+      </article>
+      <article class="project">
+        <h3>Project Management System — Django</h3>
+        <p>Developed a project management application for managing projects, tasks, and progress, using Django, MySQL, Django Forms, and role-based access control.</p>
+        <p class="tags">Django · MySQL · Django Forms</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <article class="education-item">
+        <h3>Master’s in Computer Science — Bharathiar University</h3>
+        <p>06/2021 – 04/2023</p>
+      </article>
+      <article class="education-item">
+        <h3>Bachelor’s in Computer Application — Bharathiar University</h3>
+        <p>06/2018 – 04/2021</p>
+      </article>
+    </section>
+  </body>
+</html>

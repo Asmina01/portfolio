@@ -1,0 +1,270 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --ink: #0a0b10;
+  --panel: #11121a;
+  --muted: #94a3b8;
+  --violet: #a78bfa;
+  --cyan: #67e8f9;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem;
+  background: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+  background:
+    radial-gradient(ellipse at 8% 12%, rgba(76, 49, 144, 0.075), transparent 35rem),
+    radial-gradient(ellipse at 91% 58%, rgba(25, 94, 121, 0.055), transparent 36rem),
+    #0a0b10;
+  color: #cbd5e1;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.4);
+  color: #fff;
+}
+
+.gradient-text {
+  background-image: linear-gradient(100deg, #c4b5fd 0%, #818cf8 48%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-grid {
+  background-image: radial-gradient(rgba(226, 232, 240, 0.085) 0.75px, transparent 0.75px);
+  background-size: 30px 30px;
+  mask-image: radial-gradient(ellipse at center, black 20%, transparent 76%);
+}
+
+.hero-section {
+  isolation: isolate;
+}
+
+.hero-section::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(167, 139, 250, 0.2), rgba(103, 232, 249, 0.14), transparent);
+  content: "";
+}
+
+.hero-glow-violet {
+  background: rgba(124, 58, 237, 0.22);
+}
+
+.hero-glow-cyan {
+  background: rgba(8, 145, 178, 0.17);
+}
+
+.hero-name-accent {
+  background: linear-gradient(115deg, #c4b5fd 5%, #a5b4fc 48%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-orbit {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(196, 181, 253, 0.08);
+  border-radius: 2.5rem;
+  pointer-events: none;
+}
+
+.hero-orbit-one {
+  inset: -15px 12px 13px -12px;
+  transform: rotate(-5deg);
+}
+
+.hero-orbit-two {
+  inset: 14px -12px -13px 12px;
+  border-color: rgba(103, 232, 249, 0.07);
+  transform: rotate(4deg);
+}
+
+.section-shell + .section-shell::before {
+  position: absolute;
+  top: 0;
+  right: 2rem;
+  left: 2rem;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.075), transparent);
+  content: "";
+}
+
+.bento-card,
+.timeline-panel {
+  border: 1px solid rgba(255, 255, 255, 0.075);
+  background:
+    radial-gradient(ellipse at 95% 0%, rgba(139, 92, 246, 0.06), transparent 42%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.018));
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(18px);
+}
+
+.bento-card {
+  transition: border-color 250ms ease, background-color 250ms ease, box-shadow 250ms ease;
+}
+
+.bento-card:hover {
+  border-color: rgba(196, 181, 253, 0.18);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.18), 0 0 30px rgba(124, 58, 237, 0.045);
+}
+
+.bento-kicker {
+  color: #8490a5;
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+}
+
+#about .about-card {
+  border: 1px solid rgba(255, 255, 255, 0.075);
+  background:
+    radial-gradient(ellipse at 95% 0%, rgba(139, 92, 246, 0.065), transparent 44%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.018));
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(18px);
+  transition: border-color 250ms ease, box-shadow 250ms ease;
+}
+
+#about .about-card:hover {
+  border-color: rgba(196, 181, 253, 0.17);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.18), 0 0 30px rgba(124, 58, 237, 0.045);
+}
+
+#about .about-intro-card {
+  background:
+    radial-gradient(ellipse at 98% 0%, rgba(139, 92, 246, 0.1), transparent 43%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.018));
+}
+
+#about .about-card-glow {
+  background: rgba(124, 58, 237, 0.12);
+  filter: blur(70px);
+}
+
+#about .about-focus-glow {
+  background: rgba(8, 145, 178, 0.1);
+  filter: blur(70px);
+}
+
+#about .about-topic {
+  transition: border-color 200ms ease, color 200ms ease, background-color 200ms ease;
+}
+
+#about .about-topic:hover {
+  border-color: rgba(196, 181, 253, 0.2);
+  background-color: rgba(167, 139, 250, 0.07);
+  color: #f1f5f9;
+}
+
+#about .about-tech-row {
+  transition: border-color 200ms ease, background-color 200ms ease;
+}
+
+#about .about-tech-row:hover {
+  border-color: rgba(196, 181, 253, 0.15);
+  background-color: rgba(255, 255, 255, 0.045);
+}
+
+.skill-chip {
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.025);
+}
+
+.project-card {
+  isolation: isolate;
+}
+
+.project-card-glow {
+  z-index: -1;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.28), rgba(34, 211, 238, 0.18));
+}
+
+.project-art-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse at center, black, transparent 75%);
+}
+
+.timeline-list {
+  position: relative;
+}
+
+.timeline-list::before {
+  position: absolute;
+  top: 0.4rem;
+  bottom: 0.4rem;
+  left: 0.28rem;
+  width: 1px;
+  background: linear-gradient(rgba(167, 139, 250, 0.42), rgba(103, 232, 249, 0.12), transparent);
+  content: "";
+}
+
+.timeline-dot {
+  box-shadow: 0 0 14px rgba(167, 139, 250, 0.28);
+}
+
+.contact-panel {
+  background:
+    radial-gradient(ellipse at 9% 100%, rgba(139, 92, 246, 0.085), transparent 44%),
+    linear-gradient(135deg, rgba(20, 21, 31, 0.95), rgba(14, 16, 24, 0.9));
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.2);
+}
+
+:focus-visible {
+  outline: 2px solid #a5b4fc;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+@media (max-width: 639px) {
+  .hero-orbit-one {
+    inset: -10px 7px 10px -7px;
+  }
+
+  .hero-orbit-two {
+    inset: 10px -7px -10px 7px;
+  }
+
+  .section-shell + .section-shell::before {
+    right: 1.25rem;
+    left: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
