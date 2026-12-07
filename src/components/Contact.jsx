@@ -1,4 +1,5 @@
-import { ArrowUpRight, Github, MapPin, Mail, Phone, Sparkles } from "lucide-react";
+
+import { ArrowUpRight, Github, MapPin, Mail, Sparkles } from "lucide-react";
 import { profile } from "../data";
 import { Reveal, Section } from "./ui";
 
@@ -62,21 +63,6 @@ export default function Contact() {
               </a>
             </Reveal>
             <Reveal delay={0.2}>
-              <a
-                href={`tel:${profile.phone}`}
-                className="contact-link-card group flex items-center gap-4 rounded-2xl border border-white/[0.08] bg-[#0c0d14]/55 p-4 transition hover:border-violet-200/20 hover:bg-white/[0.04]"
-              >
-                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-violet-300/[0.08] text-violet-200 transition-colors group-hover:text-cyan-100">
-                  <Phone size={18} />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block text-[11px] uppercase tracking-[0.15em] text-slate-500">Phone</span>
-                  <span className="mt-1 block text-sm font-medium text-slate-200">{profile.phone}</span>
-                </span>
-                <ArrowUpRight size={16} className="shrink-0 text-slate-600 transition group-hover:text-white" />
-              </a>
-            </Reveal>
-            <Reveal delay={0.24}>
               <div className="flex items-center gap-4 rounded-2xl border border-white/[0.08] bg-[#0c0d14]/55 p-4 sm:col-span-2 lg:col-span-1">
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-300/[0.07] text-blue-100">
                   <MapPin size={18} />
